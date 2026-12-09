@@ -1,0 +1,5 @@
+1. Import MjpegProcessor.cs and MjpegTexture.cs into project
+2. Create a plane object as a screen
+3. add the MjpegTexture to a plane object
+4. change the url to the camera url IE: http://192.168.2.149:5000/video_feed
+5. go to Edit > Project Settings > Player >Other settings. Under the Configuration heading, set Api Compatibility Level to .Net
